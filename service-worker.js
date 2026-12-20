@@ -6,7 +6,9 @@ const FILES = [
   "./app.js",
   "./manifest.webmanifest",
   "./assets/klinik-am-kurpark-logo.webp",
-  "./assets/klak-icon.svg"
+  "./assets/klak-icon.svg",
+  "./assets/klak-icon-192.png",
+  "./assets/klak-icon-512.png"
 ];
 
 self.addEventListener("install", (event) => {

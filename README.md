@@ -26,3 +26,7 @@ Auf unterstützten Browsern erscheint eine Installationsmöglichkeit. Auf Deskto
 
 ## Hinweis
 Das Original-Logo wird als bereitgestelltes Bild eingebunden. Bitte vor einer öffentlichen Veröffentlichung sicherstellen, dass die Klinik die Verwendung ihres Logos erlaubt.
+
+
+## Aktualisierung für PWA-Installation
+Dieses Paket enthält zusätzlich PNG-App-Symbole in 192×192 und 512×512 Pixeln. Bitte beim Aktualisieren den gesamten Inhalt einschließlich des Ordners `assets` hochladen und vorhandene Dateien überschreiben. Danach in Chrome die Seite neu laden.
