@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "KLAK – Vier Buchstaben, ein starkes Team",
+  "short_name": "KLAK-Song",
+  "description": "Ein musikalisches Dankeschön an die Klinik am Kurpark.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1c34",
+  "theme_color": "#10294d",
+  "icons": [
+    {
+      "src": "assets/klak-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
