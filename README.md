@@ -30,3 +30,7 @@ Das Original-Logo wird als bereitgestelltes Bild eingebunden. Bitte vor einer ö
 
 ## Aktualisierung für PWA-Installation
 Dieses Paket enthält zusätzlich PNG-App-Symbole in 192×192 und 512×512 Pixeln. Bitte beim Aktualisieren den gesamten Inhalt einschließlich des Ordners `assets` hochladen und vorhandene Dateien überschreiben. Danach in Chrome die Seite neu laden.
+
+
+## Installationshinweis
+Die Seite zeigt eine Installationsschaltfläche. Auf unterstützten Browsern öffnet sie die native Installationsabfrage. Falls der Browser keine solche Abfrage bereitstellt, zeigt die Seite die passenden Menü-Schritte. Android: Chrome-Menü > App installieren. iPhone: Safari > Teilen > Zum Home-Bildschirm.
